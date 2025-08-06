@@ -1,0 +1,8 @@
+2025-08-06 10:45:20.706845 | Roast | Input: LAZY | Output: You're that one tab in Chrome we forgot to close. 🌐
+2025-08-06 10:45:44.741136 | Roast | Input: angry | Output: You're like an IDE with no extensions — basic and stable. 🧰
+2025-08-06 11:20:21.853723 | Roast | Input: angry | Output: You're neutral — the Switzerland of personality. 🇨🇭
+2025-08-06 11:20:35.556569 | Roast | Input: lazy | Output: You're like an IDE with no extensions — basic and stable. 🧰
+2025-08-06 11:26:31.241548 | Roast | Input: being lazy | Output: You're as spicy as unsalted rice. 🍚
+2025-08-06 11:26:36.657308 | Roast | Input: Why is AI so weird | Output: You're the middle child of enthusiasm. 😐
+2025-08-06 11:28:05.686641 | Roast | Input: happy | Output: You're like a function that runs but no one calls. 🙃
+2025-08-06 11:29:17.345732 | Roast | Input: happy | Output: You said: *happy*... and still thought you’d escape a roast? 😏
